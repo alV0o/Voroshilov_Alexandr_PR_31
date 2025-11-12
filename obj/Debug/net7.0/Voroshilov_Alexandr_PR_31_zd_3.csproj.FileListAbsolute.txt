@@ -1,0 +1,15 @@
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\bin\Debug\net7.0\Voroshilov_Alexandr_PR_31_zd_3.exe
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\bin\Debug\net7.0\Voroshilov_Alexandr_PR_31_zd_3.deps.json
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\bin\Debug\net7.0\Voroshilov_Alexandr_PR_31_zd_3.runtimeconfig.json
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\bin\Debug\net7.0\Voroshilov_Alexandr_PR_31_zd_3.dll
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\bin\Debug\net7.0\Voroshilov_Alexandr_PR_31_zd_3.pdb
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\obj\Debug\net7.0\Voroshilov_Alexandr_PR_31_zd_3.csproj.AssemblyReference.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\obj\Debug\net7.0\Voroshilov_Alexandr_PR_31_zd_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\obj\Debug\net7.0\Voroshilov_Alexandr_PR_31_zd_3.AssemblyInfoInputs.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\obj\Debug\net7.0\Voroshilov_Alexandr_PR_31_zd_3.AssemblyInfo.cs
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\obj\Debug\net7.0\Voroshilov_Alexandr_PR_31_zd_3.csproj.CoreCompileInputs.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\obj\Debug\net7.0\Voroshilov_Alexandr_PR_31_zd_3.dll
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\obj\Debug\net7.0\refint\Voroshilov_Alexandr_PR_31_zd_3.dll
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\obj\Debug\net7.0\Voroshilov_Alexandr_PR_31_zd_3.pdb
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\obj\Debug\net7.0\Voroshilov_Alexandr_PR_31_zd_3.genruntimeconfig.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\voroshilov\Voroshilov_Alexandr_PR_31_zd_3\obj\Debug\net7.0\ref\Voroshilov_Alexandr_PR_31_zd_3.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "Voroshilov_Alexandr_PR_31_zd_3/1.0.0": {
+        "runtime": {
+          "Voroshilov_Alexandr_PR_31_zd_3.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Voroshilov_Alexandr_PR_31_zd_3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
